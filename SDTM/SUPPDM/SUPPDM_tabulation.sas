@@ -1,5 +1,5 @@
 /*==================================================================
-SUPPDM - Supplemental Domain
+SUPPDM - Supplemental Demographic Domain
 ==================================================================*/
 
 /* creating suppdm empty dataset */
